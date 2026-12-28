@@ -53,7 +53,11 @@ li .d{font-size:.75rem;opacity:.8}
 .msg{font-size:.8rem;margin-top:8px}
 .vozes{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
 .vozes div{background:var(--cr);color:var(--bk);padding:16px 14px;box-shadow:6px 6px 0 var(--bk);font:900 1.05rem/1.1 "Archivo",Impact,sans-serif;font-stretch:125%;font-variation-settings:"wght" 900,"wdth" 125;text-transform:uppercase}
-.vozes div:nth-child(3n+2){background:var(--or)}
+.vozes div{animation:onda 14s ease-in-out infinite;animation-delay:calc(var(--i)*2s)}
+@keyframes onda{0%,8%,30%,100%{background:var(--cr);transform:none;box-shadow:6px 6px 0 var(--bk)}
+ 17%{background:var(--or);transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--bk)}}
+.vozes div:hover{animation-play-state:paused;background:var(--or)}
+@media (prefers-reduced-motion:reduce){.vozes div{animation:none}}
 .vozes+p{margin:14px 0 0;font-size:.85rem}
 .cred{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
 .cred div{border:2px dashed var(--cr);padding:10px 12px}
@@ -102,13 +106,13 @@ footer{margin-top:34px;font-size:.75rem;opacity:.85}
 
 <h2 class="mono">Quem são as vozes do Xisto</h2>
 <div class="vozes">
-  <div>Catarina Duarte</div>
-  <div>Eduardo Loio</div>
-  <div>Felipe Barão</div>
-  <div>Germana Rodrigues</div>
-  <div>José Rebola</div>
-  <div>Miguel Calhaz</div>
-  <div>Nuno Caldeira</div>
+  <div style="--i:0">Catarina Duarte</div>
+  <div style="--i:1">Eduardo Loio</div>
+  <div style="--i:2">Felipe Barão</div>
+  <div style="--i:3">Germana Rodrigues</div>
+  <div style="--i:4">José Rebola</div>
+  <div style="--i:5">Miguel Calhaz</div>
+  <div style="--i:6">Nuno Caldeira</div>
 </div>
 
 <h2 class="mono">Créditos</h2>
