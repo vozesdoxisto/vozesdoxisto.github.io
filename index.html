@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>As Vozes do Xisto – o disco</title>
+<meta name="description" content="As Vozes do Xisto – um disco de risco e experimentação, para ouvir e cantar a Beira de outra maneira. Projeto apoiado pela Fundação GDA.">
+<meta property="og:title" content="As Vozes do Xisto – o disco">
+<meta property="og:image" content="img/capa_600.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,900&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--or:#E95C16;--cr:#EAE1CD;--bk:#181514;--tl:#168E8A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--tl);color:var(--cr);font:500 15px/1.5 "IBM Plex Mono",ui-monospace,monospace}
+a{color:inherit}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px 60px}
+.mono{letter-spacing:.12em;text-transform:uppercase}
+.ribbon{background:var(--cr);color:var(--bk)}
+.ribbon .in{max-width:1020px;margin:0 auto;padding:12px 20px;display:flex;gap:18px;align-items:center}
+.ribbon img{height:46px;width:auto;flex:none}
+.ribbon p{margin:0;font-size:.82rem}
+.ribbon b{font-weight:500;background:var(--bk);color:var(--cr);padding:1px 7px}
+header{display:grid;grid-template-columns:minmax(0,430px) 1fr;gap:38px;align-items:center;padding-top:34px}
+header img{width:100%;display:block;box-shadow:12px 12px 0 var(--bk)}
+h1{font:900 clamp(2.4rem,7vw,4.6rem)/.95 "Archivo",Impact,sans-serif;font-stretch:125%;font-variation-settings:"wght" 900,"wdth" 125;text-transform:uppercase;margin:.25em 0 .3em;color:var(--cr);text-shadow:4px 4px 0 var(--bk)}
+.tag{display:inline-block;background:var(--bk);color:var(--cr);padding:3px 10px;font-size:.78rem}
+.punch{font-size:1.1rem;max-width:34ch;border-left:5px solid var(--or);padding-left:14px;margin:0 0 6px}
+h2{display:inline-block;background:var(--bk);color:var(--cr);font-weight:500;font-size:.85rem;padding:4px 12px;margin:46px 0 16px}
+.hub{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px}
+.hub a,.hub .off{display:flex;flex-direction:column;align-items:center;gap:10px;padding:20px 12px 16px;background:var(--cr);color:var(--bk);text-decoration:none;box-shadow:6px 6px 0 var(--bk);text-align:center}
+.hub a:hover{background:var(--or);transform:translate(-2px,-2px)}
+.hub svg{width:64px;height:64px}
+.hub b{font-weight:500;font-size:.95rem;letter-spacing:.05em}
+.hub small{font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;background:var(--bk);color:var(--cr);padding:2px 8px}
+.hub a small{background:var(--or);color:var(--bk)}
+.hub .off svg{opacity:.9}
+.eta{margin:16px 0 0;font-size:.9rem}.cd{background:var(--bk);color:var(--or);padding:1px 8px;white-space:nowrap}
+.player{background:var(--cr);color:var(--bk);padding:18px 20px;display:grid;gap:10px;box-shadow:8px 8px 0 var(--bk)}
+.now{font-size:1.05rem;min-height:1.5em}
+.ctrl{display:flex;align-items:center;gap:14px}
+.ctrl button{border:0;background:var(--bk);color:var(--cr);width:40px;height:40px;font-size:.95rem;cursor:pointer}
+.ctrl button.play{width:52px;height:52px;background:var(--or);color:var(--bk)}
+.bar{flex:1;height:8px;background:#18151433;cursor:pointer;position:relative}
+.bar i{position:absolute;inset:0 auto 0 0;width:0;background:var(--or)}
+.time{font-size:.75rem;min-width:90px;text-align:right}
+ol{list-style:none;margin:18px 0 0;padding:0}
+li{display:grid;grid-template-columns:40px 1fr auto auto;gap:12px;padding:10px 8px;border-bottom:1px dashed #eae1cd80;cursor:pointer;align-items:baseline}
+li:hover{background:#0002}
+li.on{background:var(--bk);color:var(--or)}
+li .a{font-size:.75rem;opacity:.8}
+li .d{font-size:.75rem;opacity:.8}
+.msg{font-size:.8rem;margin-top:8px}
+.cred{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.cred div{border:2px dashed var(--cr);padding:10px 12px}
+.cred small{display:block;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;opacity:.8;margin-bottom:2px}
+.gda{display:flex;gap:26px;align-items:center;margin-top:54px;padding:24px;background:var(--cr);color:var(--bk);border:3px dashed var(--bk);outline:6px solid var(--or);outline-offset:-12px}
+.gda img{width:190px;height:auto;flex:none}
+.gda p{margin:0;font-size:1rem}
+.gda b{font:900 1.35rem/1.1 "Archivo",sans-serif;font-stretch:125%;text-transform:uppercase;display:block;margin-bottom:6px}
+footer{margin-top:34px;font-size:.75rem;opacity:.85}
+@media(max-width:720px){header{grid-template-columns:1fr}.gda{flex-direction:column;align-items:flex-start}li{grid-template-columns:34px 1fr auto}li .a{display:none}.ribbon p{font-size:.7rem}}
+</style>
+</head>
+<body>
+<div class="ribbon"><div class="in">
+  <img src="img/gda.png" alt="Fundação GDA">
+  <p class="mono">Projeto apoiado pela <b>Fundação GDA</b> · Apoio à Edição Fonográfica de Intérprete 2024</p>
+</div></div>
+
+<div class="wrap">
+<header>
+  <img src="img/capa.jpg" alt="Capa do disco As Vozes do Xisto">
+  <div>
+    <span class="tag mono">Lançamento 27 · 12 · 2026</span>
+    <h1>As Vozes<br>do Xisto</h1>
+    <p class="punch">Um disco de risco e experimentação, para ouvir e cantar a Beira de outra maneira.</p>
+  </div>
+</header>
+
+<h2 class="mono">Ouvir em</h2>
+<div class="hub" id="hub"></div>
+<p class="eta" id="eta"></p>
+
+<h2 class="mono">Ouvir aqui · 10 faixas</h2>
+<div class="player">
+  <div class="now" id="now">–</div>
+  <div class="ctrl">
+    <button id="prev" aria-label="Anterior">⏮</button>
+    <button id="play" class="play" aria-label="Reproduzir">▶</button>
+    <button id="next" aria-label="Seguinte">⏭</button>
+    <div class="bar" id="bar"><i id="fill"></i></div>
+    <div class="time" id="time">0:00 / 0:00</div>
+  </div>
+</div>
+<ol id="list"></ol>
+<p class="msg" id="err" hidden>Não foi possível carregar o áudio. Ouça nas plataformas.</p>
+
+<h2 class="mono">Créditos</h2>
+<div class="cred">
+  <div><small>Produção e mistura</small>Nuno Caldeira e João Augusto</div>
+  <div><small>Masterização</small>Megafone Amarelo</div>
+  <div><small>Design gráfico</small>João Augusto</div>
+  <div><small>Edição</small>As Vozes do Xisto, 2026</div>
+</div>
+
+<div class="gda">
+  <img src="img/gda.png" alt="Fundação GDA">
+  <p><b>Projeto apoiado pela Fundação GDA</b>Apoio à Edição Fonográfica de Intérprete 2024. Este disco foi gravado e editado com o apoio da Fundação GDA.</p>
+</div>
+<footer class="mono">© 2026 As Vozes do Xisto</footer>
+</div>
+
+<script>
+/* ===== EDITAR AQUI ===== */
+/* Plataformas: colar o link em url quando existir. Sem url fica "Em distribuição". */
+const PLATAFORMAS = [
+  {nome:"Spotify",       url:""},
+  {nome:"Apple Music",   url:""},
+  {nome:"Tidal",         url:""},
+  {nome:"YouTube Music", url:""},
+  {nome:"Bandcamp",      url:""}
+];
+/* Previsão para as lojas ficarem com o disco (hora de Lisboa). Ajustar conforme o estado no CD Baby. */
+const PREVISAO = "2026-12-30T13:00:00";
+const FAIXAS = [
+  {t:"Deixai Cantar as Casadas",  a:"Tradicional",                     f:"audio/01.mp3"},
+  {t:"Era Ainda Pequenino",       a:"Tradicional",                     f:"audio/02.mp3"},
+  {t:"À Beira do Rio Nascem",     a:"Tradicional",                     f:"audio/03.mp3"},
+  {t:"Raiz",                      a:"Catarina Duarte e Nuno Caldeira", f:"audio/04.mp3"},
+  {t:"Trabalhai Quebrai o Corpo", a:"Tradicional",                     f:"audio/05.mp3"},
+  {t:"Maçadeiras do Meu Linho",   a:"Tradicional",                     f:"audio/06.mp3"},
+  {t:"Toda a Vida Fui Moleira",   a:"Tradicional",                     f:"audio/07.mp3"},
+  {t:"Eu Venho de Macelada",      a:"Tradicional",                     f:"audio/08.mp3"},
+  {t:"Cantiga Bailada",           a:"Tradicional",                     f:"audio/09.mp3"},
+  {t:"Menino da Pedra Preciosa",  a:"Catarina Duarte e Nuno Caldeira", f:"audio/10.mp3"}
+];
+/* ===== FIM ===== */
+
+const LOGO={
+Spotify:'<svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#1DB954"/><g fill="none" stroke="#181514" stroke-linecap="round"><path d="M16 24c11-3 24-2 33 4" stroke-width="5"/><path d="M18 33c9-2 20-1 28 4" stroke-width="4.2"/><path d="M20 41c7-2 15-1 22 3" stroke-width="3.4"/></g></svg>',
+"Apple Music":'<svg viewBox="0 0 64 64"><defs><linearGradient id="am" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FA5C70"/><stop offset="1" stop-color="#E5283C"/></linearGradient></defs><rect x="2" y="2" width="60" height="60" rx="14" fill="url(#am)"/><path d="M26 20l20-4v23.5a6 6 0 1 1-3-5.2V24l-14 2.8V44a6 6 0 1 1-3-5.2z" fill="#fff"/></svg>',
+Tidal:'<svg viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="8" fill="#181514"/><g fill="#EAE1CD"><path d="M32 12l7 7-7 7-7-7z"/><path d="M13 21l7 7-7 7-7-7z" transform="translate(6 -2)"/><path d="M13 21l7 7-7 7-7-7z" transform="translate(32 -2)"/><path d="M32 30l7 7-7 7-7-7z"/><path d="M32 40l7 7-7 7-7-7z" transform="translate(0 -2)"/></g></svg>',
+"YouTube Music":'<svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#FF0000"/><circle cx="32" cy="32" r="19" fill="none" stroke="#fff" stroke-width="3"/><path d="M27 23.5l14 8.5-14 8.5z" fill="#fff"/></svg>',
+Bandcamp:'<svg viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="8" fill="#1DA0C3"/><path d="M8 44l16-24h32L40 44z" fill="#fff"/></svg>'
+};
+
+const $=id=>document.getElementById(id);
+const au=new Audio();au.preload="metadata";let cur=0;
+const fmt=s=>isFinite(s)?Math.floor(s/60)+":"+String(Math.floor(s%60)).padStart(2,"0"):"";
+
+$("hub").innerHTML=PLATAFORMAS.map(p=>p.url
+  ?`<a href="${p.url}" target="_blank" rel="noopener">${LOGO[p.nome]}<b>${p.nome}</b><small>Ouvir agora</small></a>`
+  :`<div class="off">${LOGO[p.nome]}<b>${p.nome}</b><small>Em distribuição</small></div>`).join("");
+const live=PLATAFORMAS.filter(p=>p.url).length;
+const pad=n=>String(n).padStart(2,"0");
+function eta(){
+  const ms=new Date(PREVISAO)-new Date();
+  let t;
+  if(live===PLATAFORMAS.length)t="Disponível em todas as plataformas.";
+  else if(live)t="Já disponível em "+live+" de "+PLATAFORMAS.length+" plataformas. As restantes chegam em breve.";
+  else if(ms>0){const s=Math.floor(ms/1000);t="Disponível nas plataformas previsivelmente dentro de <span class=\"cd\">"+Math.floor(s/3600)+" h "+pad(Math.floor(s%3600/60))+" min "+pad(s%60)+" s</span>. Entretanto, ouça aqui.";}
+  else t="A concluir a entrega às plataformas. Entretanto, ouça aqui.";
+  $("eta").innerHTML=t;
+}
+eta();setInterval(eta,1000);
+
+$("list").innerHTML=FAIXAS.map((x,i)=>`<li data-i="${i}"><span>${String(i+1).padStart(2,"0")}</span><span>${x.t}</span><span class="a">${x.a}</span><span class="d" id="d${i}"></span></li>`).join("");
+FAIXAS.forEach((x,i)=>{const m=new Audio();m.preload="metadata";m.src=x.f;m.onloadedmetadata=()=>{$("d"+i).textContent=fmt(m.duration)}});
+$("list").onclick=e=>{const li=e.target.closest("li");if(li)load(+li.dataset.i,true)};
+
+function load(i,play){
+  cur=(i+FAIXAS.length)%FAIXAS.length;
+  au.src=FAIXAS[cur].f;
+  $("now").textContent=String(cur+1).padStart(2,"0")+" – "+FAIXAS[cur].t;
+  document.querySelectorAll("li").forEach((l,k)=>l.classList.toggle("on",k==cur));
+  if(play)au.play().catch(()=>{});
+}
+$("play").onclick=()=>au.paused?au.play():au.pause();
+$("prev").onclick=()=>load(cur-1,true);
+$("next").onclick=()=>load(cur+1,true);
+au.onplay=()=>$("play").textContent="⏸";
+au.onpause=()=>$("play").textContent="▶";
+au.onended=()=>load(cur+1,true);
+au.onerror=()=>{$("err").hidden=false};
+au.ontimeupdate=()=>{$("fill").style.width=(au.currentTime/au.duration*100||0)+"%";$("time").textContent=fmt(au.currentTime)+" / "+fmt(au.duration)};
+$("bar").onclick=e=>{const r=$("bar").getBoundingClientRect();if(au.duration)au.currentTime=au.duration*(e.clientX-r.left)/r.width};
+load(0,false);
+</script>
+</body>
+</html>
